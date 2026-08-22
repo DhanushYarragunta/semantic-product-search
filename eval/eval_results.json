@@ -1,0 +1,77 @@
+{
+  "BM25 (baseline)": {
+    "recall@10": 0.4,
+    "ndcg@10": 0.27405202991481104,
+    "mrr": 0.23399999999999999,
+    "per_difficulty_breakdown": {
+      "easy": {
+        "recall": 0.6,
+        "ndcg": 0.42156438791918444,
+        "mrr": 0.36666666666666664,
+        "count": 15
+      },
+      "medium": {
+        "recall": 0.55,
+        "ndcg": 0.36895678384763925,
+        "mrr": 0.31,
+        "count": 20
+      },
+      "hard": {
+        "recall": 0.0,
+        "ndcg": 0.0,
+        "mrr": 0.0,
+        "count": 15
+      }
+    }
+  },
+  "Bi-Encoder (FAISS)": {
+    "recall@10": 0.22,
+    "ndcg@10": 0.13022697243372577,
+    "mrr": 0.10288888888888888,
+    "per_difficulty_breakdown": {
+      "easy": {
+        "recall": 0.6,
+        "ndcg": 0.37195925816339,
+        "mrr": 0.3022222222222222,
+        "count": 15
+      },
+      "medium": {
+        "recall": 0.1,
+        "ndcg": 0.04659798746177194,
+        "mrr": 0.030555555555555558,
+        "count": 20
+      },
+      "hard": {
+        "recall": 0.0,
+        "ndcg": 0.0,
+        "mrr": 0.0,
+        "count": 15
+      }
+    }
+  },
+  "Bi-Encoder + Cross-Encoder": {
+    "recall@10": 0.26,
+    "ndcg@10": 0.2452371901428583,
+    "mrr": 0.24,
+    "per_difficulty_breakdown": {
+      "easy": {
+        "recall": 0.6,
+        "ndcg": 0.5507906338095278,
+        "mrr": 0.5333333333333333,
+        "count": 15
+      },
+      "medium": {
+        "recall": 0.2,
+        "ndcg": 0.2,
+        "mrr": 0.2,
+        "count": 20
+      },
+      "hard": {
+        "recall": 0.0,
+        "ndcg": 0.0,
+        "mrr": 0.0,
+        "count": 15
+      }
+    }
+  }
+}

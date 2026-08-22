@@ -1,0 +1,32 @@
+# generated files, around 80 MB, not worth pushing
+data/
+indices/
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# virtual envs
+venv/
+.venv/
+env/
+
+# editors
+.vscode/
+.idea/
+*.swp
+
+# os
+.DS_Store
+Thumbs.db
+
+# misc
+.env
+*.log
+
+# my own notes, not part of the project
+resume_bullets.md
