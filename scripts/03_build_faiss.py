@@ -1,7 +1,6 @@
 """Step 3: embed all the products and build the FAISS index.
 
-This is the slow step. On CPU it takes a few minutes for 30k products, so
-don't panic when the progress bar crawls.
+Embedding the full catalog can take several minutes on CPU.
 """
 
 import os

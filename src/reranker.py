@@ -3,7 +3,7 @@
 The bi-encoder makes one vector for the query and one for the product and
 compares them. The cross-encoder reads the query and the product text
 together, which is more accurate but much slower. So it only gets the 50
-candidates FAISS already shortlisted, never all 30k products.
+candidates FAISS already shortlisted.
 """
 
 import sys

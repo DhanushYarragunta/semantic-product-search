@@ -12,10 +12,9 @@ CATEGORY = "All_Beauty"
 META_URL = f"hf://datasets/{DATASET_NAME}/raw/meta_categories/meta_{CATEGORY}.jsonl"
 REVIEW_URL = f"hf://datasets/{DATASET_NAME}/raw/review_categories/{CATEGORY}.jsonl"
 
-# How much data to keep. 30k products is enough to be interesting and still
-# fits in my laptop's RAM.
-PRODUCT_SAMPLE_SIZE = 30_000
-REVIEW_MAX_PER_PRODUCT = 50
+# Keep the entire cleaned catalog by default. Set an integer for smaller runs.
+PRODUCT_SAMPLE_SIZE = None
+REVIEW_MAX_PER_PRODUCT = 100
 RANDOM_SEED = 42
 
 # Junk rows to throw away while cleaning

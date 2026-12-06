@@ -1,8 +1,4 @@
-"""Evaluation metrics.
-
-Every query in my eval set has exactly one correct product, so recall@k here
-is really "did the right product show up in the top k or not".
-"""
+"""Ranking metrics for queries with one or more relevant products."""
 
 import json
 import math
@@ -51,12 +47,14 @@ def mrr_at_k(retrieved_ids, relevant_ids, k):
     return 0.0
 
 
-def evaluate_search_method(search_fn, eval_queries, top_k=10):
+def evaluate_search_method(search_fn, eval_queries, top_k=10, *, rankings=None):
     """Runs every query through one search function and averages the metrics.
 
     search_fn can be BM25, FAISS or the reranked pipeline. It just has to
-    take (query, top_k) and return a list of (asin, score).
+    take (query, top_k) and return a list of (asin, score). If provided,
+    rankings collects one returned top-k list per query, in input order.
     """
+    total_hits = 0
     total_recall = 0.0
     total_ndcg = 0.0
     total_mrr = 0.0
@@ -67,27 +65,32 @@ def evaluate_search_method(search_fn, eval_queries, top_k=10):
         relevant_asin = item["relevant_asin"]
         difficulty = item.get("difficulty", "unknown")
 
-        # normally one asin, but allow a list in case I add multi-answer queries
+        # The generated benchmark labels one product. Shopper requests can match many.
         if isinstance(relevant_asin, str):
             relevant_ids = {relevant_asin}
         else:
             relevant_ids = set(relevant_asin)
 
-        results = search_fn(query, top_k)
+        results = list(search_fn(query, top_k))[:top_k]
+        if rankings is not None:
+            rankings.append(results)
         retrieved_ids = [asin for asin, _ in results]
 
         recall = recall_at_k(retrieved_ids, relevant_ids, top_k)
         ndcg = ndcg_at_k(retrieved_ids, relevant_ids, top_k)
         mrr = mrr_at_k(retrieved_ids, relevant_ids, top_k)
+        hit = int(mrr > 0)
 
+        total_hits += hit
         total_recall += recall
         total_ndcg += ndcg
         total_mrr += mrr
 
         if difficulty not in by_difficulty:
             by_difficulty[difficulty] = {
-                "recall": 0.0, "ndcg": 0.0, "mrr": 0.0, "count": 0
+                "hits": 0, "recall": 0.0, "ndcg": 0.0, "mrr": 0.0, "count": 0
             }
+        by_difficulty[difficulty]["hits"] += hit
         by_difficulty[difficulty]["recall"] += recall
         by_difficulty[difficulty]["ndcg"] += ndcg
         by_difficulty[difficulty]["mrr"] += mrr
@@ -99,11 +102,15 @@ def evaluate_search_method(search_fn, eval_queries, top_k=10):
 
     for stats in by_difficulty.values():
         count = stats["count"]
+        stats["hit_rate"] = stats["hits"] / count
         stats["recall"] /= count
         stats["ndcg"] /= count
         stats["mrr"] /= count
 
     return {
+        f"hit_rate@{top_k}": total_hits / n,
+        "hits": total_hits,
+        "query_count": n,
         f"recall@{top_k}": total_recall / n,
         f"ndcg@{top_k}": total_ndcg / n,
         f"mrr@{top_k}": total_mrr / n,
@@ -114,12 +121,13 @@ def evaluate_search_method(search_fn, eval_queries, top_k=10):
 def format_comparison_table(results, top_k=10):
     """Markdown table so I can paste the numbers straight into the README."""
     lines = [
-        f"| Method | Recall@{top_k} | NDCG@{top_k} | MRR@{top_k} |",
-        "|--------|-----------|---------|-----|",
+        f"| Method | Hit@{top_k} | Recall@{top_k} | NDCG@{top_k} | MRR@{top_k} |",
+        "|--------|--------|-----------|---------|-----|",
     ]
     for method, metrics in results.items():
+        hits = f"{metrics['hits']}/{metrics['query_count']}" if "hits" in metrics else "—"
         recall = metrics.get(f"recall@{top_k}", 0.0)
         ndcg = metrics.get(f"ndcg@{top_k}", 0.0)
         mrr = metrics.get(f"mrr@{top_k}", 0.0)
-        lines.append(f"| {method} | {recall:.4f} | {ndcg:.4f} | {mrr:.4f} |")
+        lines.append(f"| {method} | {hits} | {recall:.4f} | {ndcg:.4f} | {mrr:.4f} |")
     return "\n".join(lines)

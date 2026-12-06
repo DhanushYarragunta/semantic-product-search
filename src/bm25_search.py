@@ -33,7 +33,7 @@ class BM25Search:
         scores = self.index.get_scores(tokens)
 
         # argpartition just splits out the best top_k instead of sorting all
-        # 30k scores, then I sort only those. Sorting everything was making
+        # catalog scores, then I sort only those. Sorting everything was making
         # the evaluation noticeably slower.
         if top_k < len(scores):
             top_idx = np.argpartition(scores, -top_k)[-top_k:]

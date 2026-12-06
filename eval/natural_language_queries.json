@@ -1,0 +1,774 @@
+[
+  {
+    "id": "easy-01",
+    "query": "What is a fragrance-free face moisturizer for dry skin?",
+    "difficulty": "easy",
+    "pass_criterion": "A facial moisturizer explicitly described as fragrance-free or unscented and suitable for dry skin. A dual face/body product counts if facial use is explicit.",
+    "relevant_asin": [
+      "B001FYT87G",
+      "B0111ED4XS",
+      "B014T3QBLK",
+      "B07YLSHVXC",
+      "B07Z5W7NXY",
+      "B0B8XS268N"
+    ]
+  },
+  {
+    "id": "easy-02",
+    "query": "I'm looking for a mineral face sunscreen with SPF 30 or higher.",
+    "difficulty": "easy",
+    "pass_criterion": "A face sunscreen rated at least SPF 30 that is described as mineral or specifies zinc oxide or titanium dioxide as its UV filters without contradictory evidence of organic UV filters. A facial moisturizer with mineral SPF counts if the same conditions are met.",
+    "relevant_asin": [
+      "B01J4FSPDK",
+      "B07B6KN27X",
+      "B07B6LR88K",
+      "B07BR38ML4",
+      "B07BRB3F19",
+      "B07XGC5VNC",
+      "B07YP2L9R3",
+      "B083VSWJ9H",
+      "B08NRNF7ZD"
+    ]
+  },
+  {
+    "id": "easy-03",
+    "query": "Show me a clarifying shampoo that removes styling product buildup.",
+    "difficulty": "easy",
+    "pass_criterion": "A shampoo marketed as clarifying or deep-cleansing for buildup from styling or other hair products. A listing that describes removal of product residue counts even if it does not use the term clarifying.",
+    "relevant_asin": [
+      "B007N4W810",
+      "B01CDKFO4G",
+      "B01IWME1HA",
+      "B07B6F7NJ5",
+      "B07BB78N2B",
+      "B07DGKQWSB",
+      "B07JKK1GTC",
+      "B0BBY271B6"
+    ]
+  },
+  {
+    "id": "easy-04",
+    "query": "I need a leave-in conditioner that helps detangle curly hair.",
+    "difficulty": "easy",
+    "pass_criterion": "A leave-in conditioner or leave-in conditioning detangler explicitly intended for curls or for all hair types and described as detangling, improving combability, or smoothing knots.",
+    "relevant_asin": [
+      "B00TQ2P5J4",
+      "B0896VG84J",
+      "B08HGQ6GHN"
+    ]
+  },
+  {
+    "id": "easy-05",
+    "query": "Show me a waterproof black mascara for everyday wear.",
+    "difficulty": "easy",
+    "pass_criterion": "A mascara whose listed shade is black or a named black shade and is explicitly described as waterproof. A set counts if it includes a listed black waterproof mascara.",
+    "relevant_asin": [
+      "B00021VJR0",
+      "B0007U9JSC",
+      "B00JD096IU",
+      "B01EO2FR84",
+      "B01LWSTO8G",
+      "B01MTIOTUA",
+      "B07MHJLNML",
+      "B085KVCHM3",
+      "B0865RQZRJ",
+      "B086X3NQ1D",
+      "B08BQVJWZ9",
+      "B08MKRZRPC",
+      "B08XQJDXBS",
+      "B093T1P9FT",
+      "B09N8NZ666"
+    ]
+  },
+  {
+    "id": "easy-06",
+    "query": "I need a clear brow gel to hold my eyebrows in place.",
+    "difficulty": "easy",
+    "pass_criterion": "A clear gel for shaping or setting eyebrows. A clear multipurpose lash-and-brow gel counts if the listing describes setting or shaping brows.",
+    "relevant_asin": [
+      "B00M2JQ4Q6",
+      "B00MQ7QODW",
+      "B01B5AKVIY",
+      "B0915HRTVD",
+      "B09316DLHW",
+      "B093FB9KY6"
+    ]
+  },
+  {
+    "id": "easy-07",
+    "query": "I want a tinted lip balm with SPF for daytime.",
+    "difficulty": "easy",
+    "pass_criterion": "A lip balm or lip moisturizer with an explicitly stated SPF and a visible tint. Clear SPF lip products and tinted balms without an SPF rating are excluded.",
+    "relevant_asin": [
+      "B07J1DL7TK",
+      "B07PDSZ48L"
+    ]
+  },
+  {
+    "id": "easy-08",
+    "query": "Show me a stainless steel cuticle nipper for trimming hangnails.",
+    "difficulty": "easy",
+    "pass_criterion": "A cuticle nipper with stainless steel construction made for trimming cuticles or hangnails. A kit counts if a qualifying nipper is included. Nail clippers alone and cuticle pushers alone are excluded.",
+    "relevant_asin": [
+      "B00EE5A5MU",
+      "B00W8T7130",
+      "B00YTZCVOA",
+      "B00YV401E6",
+      "B012URQ0D6",
+      "B01JIOHJFC",
+      "B01N41MYDC",
+      "B07CL3QTCK",
+      "B07CQB9H3D",
+      "B07F38JTC1",
+      "B07NVQJ8R8",
+      "B07S9P7HZB",
+      "B07VF3RNQP",
+      "B086L8VXBD",
+      "B08869ZFCG",
+      "B089LN7X8Y",
+      "B089WCHS3Y",
+      "B089WFLPQ8",
+      "B08JXGQ8FF"
+    ]
+  },
+  {
+    "id": "easy-09",
+    "query": "I want an acetone-free nail polish remover for regular polish.",
+    "difficulty": "easy",
+    "pass_criterion": "An acetone-free remover for conventional nail polish, including liquids, wipes, or pads. Generic nail polish remover counts unless the listing limits its use to a specialty system such as gel or dip.",
+    "relevant_asin": [
+      "B0018BYKLU",
+      "B00NC9BWXA",
+      "B014GCS7MK",
+      "B01AKU8B0A",
+      "B01AKUDT20",
+      "B07FFCK54R",
+      "B07JR5GYXS",
+      "B08B466J2C",
+      "B08MFM6HXR"
+    ]
+  },
+  {
+    "id": "easy-10",
+    "query": "Where can I find a boar bristle hairbrush for fine hair?",
+    "difficulty": "easy",
+    "pass_criterion": "A hairbrush with natural boar bristles stated to work for fine or thin hair or all hair types. Mixed boar-and-synthetic bristles count; a brush with synthetic bristles only is excluded.",
+    "relevant_asin": [
+      "B00R1TAN7I",
+      "B0714CQZY6",
+      "B07HNMR45N",
+      "B07JNTHSBS",
+      "B07L3LGZ5B",
+      "B07RX25PSS",
+      "B081Q9QGDQ",
+      "B083M7MNLP",
+      "B08THQX1P8",
+      "B0B8DB17VT"
+    ]
+  },
+  {
+    "id": "easy-11",
+    "query": "I need a washable makeup sponge for applying liquid foundation.",
+    "difficulty": "easy",
+    "pass_criterion": "A washable or reusable makeup sponge intended for liquid foundation. A listing with cleaning instructions is evidence of washability, and a set counts if a qualifying sponge is included.",
+    "relevant_asin": [
+      "B0747S2SVX",
+      "B079HJWSFY",
+      "B07GDNY2RS",
+      "B07GVC4SRH",
+      "B088BR1QG7",
+      "B08FCB582X",
+      "B08FCBXJFB",
+      "B097YYB2GV",
+      "B09H6GWMFY"
+    ]
+  },
+  {
+    "id": "easy-12",
+    "query": "Can you find a travel-size vanilla body mist?",
+    "difficulty": "easy",
+    "pass_criterion": "A body or fragrance mist with a stated vanilla scent or note and a bottle labeled travel size or at most 100 mL (3.4 fl oz). A perfume, oil, or unrelated room mist is excluded.",
+    "relevant_asin": [
+      "B001KER0GC",
+      "B00J2O1R8Y",
+      "B00XPRU7I0"
+    ]
+  },
+  {
+    "id": "easy-13",
+    "query": "Show me an unscented aluminum-free deodorant stick.",
+    "difficulty": "easy",
+    "pass_criterion": "A deodorant stick, solid stick, or gel stick explicitly labeled aluminum-free and unscented or fragrance-free. Sprays, roll-ons, pastes in jars, and scented variants are excluded.",
+    "relevant_asin": [
+      "B008KKAXRW",
+      "B082MYW4ZS"
+    ]
+  },
+  {
+    "id": "easy-14",
+    "query": "I'm looking for a whitening toothpaste with fluoride.",
+    "difficulty": "easy",
+    "pass_criterion": "A toothpaste whose listing advertises whitening or removal of surface stains and explicitly states that it contains fluoride or names a fluoride compound in its ingredients.",
+    "relevant_asin": [
+      "B005EZ7CMA",
+      "B00AQ0638W",
+      "B00DY59U2W",
+      "B00M9ROBWU"
+    ]
+  },
+  {
+    "id": "easy-15",
+    "query": "Show me a beard oil with a sandalwood scent.",
+    "difficulty": "easy",
+    "pass_criterion": "An oil for beard care with a stated sandalwood fragrance or sandalwood scent note. A grooming kit counts if the included beard oil is specifically identified as sandalwood-scented.",
+    "relevant_asin": [
+      "B00QWIUUBS",
+      "B07BZ472W5",
+      "B07L7WLJNW",
+      "B07W7TM11X",
+      "B08G5CWKDY"
+    ]
+  },
+  {
+    "id": "medium-01",
+    "query": "I need a mineral face sunscreen that comes in a stick so I can reapply on the go.",
+    "difficulty": "medium",
+    "pass_criterion": "A sunscreen stick marked for facial use with mineral-only UV filters such as zinc oxide and titanium dioxide.",
+    "relevant_asin": [
+      "B07PQTVVHK"
+    ]
+  },
+  {
+    "id": "medium-02",
+    "query": "Can you find a purple shampoo to tone yellow out of blonde hair?",
+    "difficulty": "medium",
+    "pass_criterion": "A purple or violet shampoo marketed to neutralize yellow or brassy tones in blonde, highlighted, or bleached hair.",
+    "relevant_asin": [
+      "B08DHC87PS",
+      "B07XV94HW7",
+      "B07VKCQJDN",
+      "B07CMDR2QL",
+      "B07KDVBZL6",
+      "B08RY6S25W",
+      "B082RD77G5",
+      "B07193MNQ7",
+      "B08294KNHZ",
+      "B096FNC2GR",
+      "B08QKXY1KN"
+    ]
+  },
+  {
+    "id": "medium-03",
+    "query": "I need a face wash for sensitive skin that has no added fragrance.",
+    "difficulty": "medium",
+    "pass_criterion": "A facial cleanser identified as fragrance-free or unscented and suitable for sensitive skin.",
+    "relevant_asin": [
+      "B07F2PGQ8G",
+      "B072M63JMY",
+      "B085ZD6G1Y",
+      "B09C6SQ1DM",
+      "B07MYGRQRD",
+      "B071V519QW",
+      "B0163GB1NE",
+      "B01FY87G9U"
+    ]
+  },
+  {
+    "id": "medium-04",
+    "query": "I want a hand cream with shea butter that won't leave my hands greasy.",
+    "difficulty": "medium",
+    "pass_criterion": "A hand cream, hand balm, or hand lotion that contains shea butter and is described as non-greasy or quickly absorbing.",
+    "relevant_asin": [
+      "B07K7X1G6N",
+      "B00J501ST8",
+      "B07JNMSYX3",
+      "B00ED3UP32",
+      "B00ED3N3ZE",
+      "B07PB5W6FF",
+      "B085QLZFGJ",
+      "B00L3LGJAA",
+      "B09P7VYKF9",
+      "B06XPZGGLM"
+    ]
+  },
+  {
+    "id": "medium-05",
+    "query": "Can you find fake lashes I can put on without lash glue and use again?",
+    "difficulty": "medium",
+    "pass_criterion": "Reusable false lashes that attach magnetically or use a built-in self-adhesive mechanism without separate lash glue.",
+    "relevant_asin": [
+      "B09NVQTGX6",
+      "B07TSS6D6W",
+      "B07SHDNCMG",
+      "B09NLX7H9R",
+      "B09P3GHC1J",
+      "B09GV9T5QF",
+      "B09NXFSH9P",
+      "B09P336DG3",
+      "B09P59K9GG",
+      "B077D4921Z",
+      "B09NKC8TW7",
+      "B0B9HT1164",
+      "B09ZP8TK87",
+      "B07JHFTQ2N",
+      "B09PKYB5ZW",
+      "B09P35NFZS",
+      "B09PKXPPKY",
+      "B09MLWBQZH",
+      "B09MLWXWWM",
+      "B09PKXBJZQ",
+      "B07N5ZF5TF",
+      "B07JZFPV87",
+      "B07RWSGJBP"
+    ]
+  },
+  {
+    "id": "medium-06",
+    "query": "Can you find me a waterproof brown mascara instead of black?",
+    "difficulty": "medium",
+    "pass_criterion": "Waterproof mascara for eyelashes whose listing confirms a brown or black-brown mascara shade or explicitly includes it in a multipack. Black-only listings, generic color charts, and brown brow pencils fail.",
+    "relevant_asin": [
+      "B00KGCV1X2",
+      "B003DGJDOW",
+      "B073WWB1HV",
+      "B00PNNCTLC",
+      "B00SKE8JH4",
+      "B07RFKJZ5M"
+    ]
+  },
+  {
+    "id": "medium-07",
+    "query": "Where can I find press-on nails in a short square shape?",
+    "difficulty": "medium",
+    "pass_criterion": "Press-on or glue-on artificial nails sold in a short length and square or soft-square shape.",
+    "relevant_asin": [
+      "B09VNYGZZ5",
+      "B0B7D97ZKM",
+      "B0B18DG5PL",
+      "B0B188VH8T",
+      "B0B18B5H7T",
+      "B0B18B1JH7",
+      "B0BNH4FKW5",
+      "B0BGRTZX6M",
+      "B0BGHD2XT4",
+      "B09TB38K4G",
+      "B0B4SWR5DF",
+      "B09CTN617C",
+      "B0B9BH5DM5",
+      "B0BGHDSJMT",
+      "B08X2FVNM2",
+      "B0C37717WB",
+      "B0BGHFQBW8",
+      "B0BB2CVTPS",
+      "B09W1B9G11",
+      "B09W19G929",
+      "B09W19JS94",
+      "B087RB67XK",
+      "B083DFCQ3M",
+      "B089NQ8L69",
+      "B08ZJD5CQN",
+      "B0B94N6J5N",
+      "B08ZHZ8BPX",
+      "B08LSSBS3L",
+      "B09CSZ6C77",
+      "B08LS5ZMSL",
+      "B0B396W71H",
+      "B087M9B4FT",
+      "B087PDRQ1Q",
+      "B088TM5X2X"
+    ]
+  },
+  {
+    "id": "medium-08",
+    "query": "Can you find an adult toothbrush that's soft and has a small head?",
+    "difficulty": "medium",
+    "pass_criterion": "A manual toothbrush for adults with soft or ultra-soft bristles and a small or compact brush head.",
+    "relevant_asin": [
+      "B07RWHRH5S",
+      "B01N4DO3WN",
+      "B083N321ZQ",
+      "B07NVWC8K3"
+    ]
+  },
+  {
+    "id": "medium-09",
+    "query": "I want a little electric trimmer with a light so I can see the peach fuzz on my face.",
+    "difficulty": "medium",
+    "pass_criterion": "A powered facial hair trimmer or peach-fuzz remover with a built-in light that illuminates the skin or hair during use.",
+    "relevant_asin": [
+      "B09H49HJ1S",
+      "B07MS8N5B7",
+      "B07PHC19TL",
+      "B08HJVB3G5",
+      "B08NJM76YF",
+      "B07D269DRR",
+      "B08L6KQH1L",
+      "B07H8Y5QT2",
+      "B088B97H7F"
+    ]
+  },
+  {
+    "id": "medium-10",
+    "query": "I'm looking for a cedar-scented beard oil that doesn't leave it greasy.",
+    "difficulty": "medium",
+    "pass_criterion": "A beard-conditioning oil whose listing identifies cedar or cedarwood in the fragrance and describes the oil as non-greasy, lightweight, or fast-absorbing.",
+    "relevant_asin": [
+      "B08G5CWKDY",
+      "B072DYS5YD"
+    ]
+  },
+  {
+    "id": "medium-11",
+    "query": "I’m looking for a shower cap with a cloth lining that I can reuse.",
+    "difficulty": "medium",
+    "pass_criterion": "A reusable shower cap with a fabric interior, such as terry cloth, microfiber, or satin.",
+    "relevant_asin": [
+      "B07BWBL2SK",
+      "B005IYZLWU",
+      "B091HCC1JT",
+      "B093WFLJ8M",
+      "B093WBF4VM",
+      "B07923RC3Z",
+      "B0786WXVBL",
+      "B091HFYNGW"
+    ]
+  },
+  {
+    "id": "medium-12",
+    "query": "I need a wide-tooth comb with a handle that can hang in the shower.",
+    "difficulty": "medium",
+    "pass_criterion": "A wide-tooth comb suitable for wet hair with an integrated hook, loop, or hanging hole.",
+    "relevant_asin": [
+      "B07WX7FG8V",
+      "B08SQDW3DJ",
+      "B08SR1H9VG",
+      "B08SQLGBYW",
+      "B07F7XPRW2",
+      "B08XPKCBP4",
+      "B097SWTLQB"
+    ]
+  },
+  {
+    "id": "medium-13",
+    "query": "I'm looking for a lavender bath soak with Epsom salt that I can pour into the tub.",
+    "difficulty": "medium",
+    "pass_criterion": "A lavender-scented bath salt or bath soak with Epsom salt or magnesium sulfate as an ingredient. Bath bombs and non-lavender variants fail.",
+    "relevant_asin": [
+      "B01GET0Q5Y",
+      "B01DLIR0LO",
+      "B06XSZQ8VT",
+      "B06XZFNHK2",
+      "B01BXG7YTY",
+      "B06XZKDGHP"
+    ]
+  },
+  {
+    "id": "medium-14",
+    "query": "Can you find a foot cream with urea for my rough heels?",
+    "difficulty": "medium",
+    "pass_criterion": "A cream or balm containing urea and marketed to moisturize or soften rough, dry, cracked, or callused feet or heels.",
+    "relevant_asin": [
+      "B09J4PQWQT",
+      "B079SW32Y6",
+      "B07WFQMC18",
+      "B089G8H9X3",
+      "B07KZLL1GB"
+    ]
+  },
+  {
+    "id": "medium-15",
+    "query": "I'm after roll-on deodorant that doesn't use aluminum.",
+    "difficulty": "medium",
+    "pass_criterion": "A roll-on deodorant described as aluminum-free or free of aluminum salts. Crystal roll-ons containing potassium alum or ammonium alum fail.",
+    "relevant_asin": [
+      "B07562QQ13",
+      "B017OL4BHA",
+      "B07CYJMWQJ",
+      "B076QJP5BN",
+      "B076PLZ1K6",
+      "B09JT34KYK",
+      "B07H3Z8XMP",
+      "B07V4K97Q5",
+      "B076QLSJTW",
+      "B07FTGTTZ4",
+      "B079VVP246"
+    ]
+  },
+  {
+    "id": "medium-16",
+    "query": "Where can I get a facial roller made of stainless steel so I can put it in the fridge?",
+    "difficulty": "medium",
+    "pass_criterion": "A skin-contact face roller made with stainless steel and intended for cooling, chilling, or cold facial massage.",
+    "relevant_asin": [
+      "B08XW29V61",
+      "B095CG99D8",
+      "B0872YGN4D",
+      "B08R3KHG94",
+      "B073B2ZXD3",
+      "B0894S59SB",
+      "B016APMMQI"
+    ]
+  },
+  {
+    "id": "medium-17",
+    "query": "I want a powder to stop my face looking oily that doesn't leave any tint.",
+    "difficulty": "medium",
+    "pass_criterion": "A translucent or clear face powder marketed for oil control, matte finish, or shine reduction.",
+    "relevant_asin": [
+      "B07871RLLG",
+      "B0816CG17D",
+      "B0816BX92M"
+    ]
+  },
+  {
+    "id": "medium-18",
+    "query": "I want a satin bonnet I can wear to bed and adjust so it doesn't slip off.",
+    "difficulty": "medium",
+    "pass_criterion": "A satin sleep bonnet for adults with an adjustable strap, tie, drawstring, or similar adjustable fit.",
+    "relevant_asin": [
+      "B094CP8LRF",
+      "B08MT4VV66",
+      "B0B671FTR9",
+      "B08HHVP96L",
+      "B08B88S6DQ",
+      "B08HL4JJPS",
+      "B091MWMXYD",
+      "B08NPHQL9S",
+      "B083K62WNV",
+      "B08TQRBT4B",
+      "B0892GP12S",
+      "B08MF2DTQ4",
+      "B09BFZDCS3",
+      "B08LZ65WT5",
+      "B08SWJ9FXH",
+      "B08MF1K63B",
+      "B08XYTTRPL"
+    ]
+  },
+  {
+    "id": "medium-19",
+    "query": "Can you find a small refillable perfume sprayer that I can take in my carry-on?",
+    "difficulty": "medium",
+    "pass_criterion": "A refillable perfume atomizer with spray delivery and a travel-sized capacity.",
+    "relevant_asin": [
+      "B076P4D9Q1",
+      "B076P6FHQH",
+      "B09MLSL46N",
+      "B09J7RT53D",
+      "B07XGKF3P5",
+      "B07TWW8X6C",
+      "B073V4FZPT",
+      "B07K3TTJSW",
+      "B0755T3NQ1",
+      "B015A5DGG4",
+      "B07VK4FHPJ",
+      "B08RRZVFW4",
+      "B07P9G9ZJQ",
+      "B082S7LCSF",
+      "B083JSWLFR",
+      "B089M23MKM",
+      "B08CH6598L",
+      "B08DLX23HJ",
+      "B085KWG93L",
+      "B07Y55BP8T",
+      "B076QYSGQM",
+      "B07VJBJCC1",
+      "B01CG61OC8",
+      "B00RVXIRKY"
+    ]
+  },
+  {
+    "id": "medium-20",
+    "query": "I'm looking for hairspray that holds a style but I can still brush out at the end of the day.",
+    "difficulty": "medium",
+    "pass_criterion": "A hairspray that provides styling hold and is explicitly marketed as brushable or easy to brush out.",
+    "relevant_asin": [
+      "B07SSL9K5M",
+      "B07PM95Q2Q",
+      "B077QKW9PY",
+      "B083LHVCXX",
+      "B07G375Q36",
+      "B09BD7RJ7K"
+    ]
+  },
+  {
+    "id": "heat-protectant",
+    "query": "What should I put on my hair before using a hot flat iron so it does not burn?",
+    "difficulty": "hard",
+    "pass_criterion": "A topical heat protectant formulated for use before flat ironing.",
+    "relevant_asin": [
+      "B013ISGICY",
+      "B0BRXQZZ63"
+    ]
+  },
+  {
+    "id": "dry-shampoo",
+    "query": "How can I soak up grease at my roots between washes without getting my hair wet?",
+    "difficulty": "hard",
+    "pass_criterion": "A no-rinse dry shampoo intended to absorb oil between washes.",
+    "relevant_asin": [
+      "B01GKFNS9S",
+      "B079TZ6265",
+      "B01NBU6ZBI"
+    ]
+  },
+  {
+    "id": "back-scrubber",
+    "query": "I can't reach between my shoulder blades when I wash. What can I use?",
+    "difficulty": "hard",
+    "pass_criterion": "A bath brush or scrubber designed to reach the back during washing.",
+    "relevant_asin": [
+      "B08DNN8S93",
+      "B08DNM12FX"
+    ]
+  },
+  {
+    "id": "shower-steamer",
+    "query": "I'm after a little scented tablet that goes on the floor while the hot water is running.",
+    "difficulty": "hard",
+    "pass_criterion": "A scented tablet designed to be placed on the shower floor and activated by water.",
+    "relevant_asin": [
+      "B004Y01CJK",
+      "B086RBY64B"
+    ]
+  },
+  {
+    "id": "overnight-lip-mask",
+    "query": "I need something for cracked lips that stays on while I sleep.",
+    "difficulty": "hard",
+    "pass_criterion": "A moisturizing lip treatment designed for overnight wear.",
+    "relevant_asin": [
+      "B081B5Q25D",
+      "B075SXJG5T",
+      "B082Z8SR6C",
+      "B08BWTM9DZ",
+      "B09MD5YTR9",
+      "B07N53XT2T"
+    ]
+  },
+  {
+    "id": "cuticle-oil",
+    "query": "The skin around my fingernails cracks and peels in the winter. I want something oily to soften the edges.",
+    "difficulty": "hard",
+    "pass_criterion": "An oil-based product designed to moisturize cuticles.",
+    "relevant_asin": [
+      "B00UW28UZS",
+      "B01KW17CC0",
+      "B09DTL3RX4",
+      "B08312P53K",
+      "B086S5CHTD"
+    ]
+  },
+  {
+    "id": "protective-acne-patch",
+    "query": "What can I stick over a zit so I stop picking at it and it does not rub on my pillow?",
+    "difficulty": "hard",
+    "pass_criterion": "An adhesive blemish or hydrocolloid pimple patch designed to cover and protect active facial blemishes.",
+    "relevant_asin": [
+      "B00R2JOSDC"
+    ]
+  },
+  {
+    "id": "root-lift",
+    "query": "What can I use so the roots of my thin, limp hair do not lie flat against my head?",
+    "difficulty": "hard",
+    "pass_criterion": "A root-lifting or volumizing product marketed for adding body to flat or fine human scalp hair.",
+    "relevant_asin": [
+      "B01EOEUUSY",
+      "B07QWYFRZ9",
+      "B001KUPR4I",
+      "B075LMZPSJ"
+    ]
+  },
+  {
+    "id": "mesh-hair-donut",
+    "query": "I need a padded ring to help my bun look bigger even though my hair is fine.",
+    "difficulty": "hard",
+    "pass_criterion": "A bun donut, pad or shaping ring for adding volume to a hair bun.",
+    "relevant_asin": [
+      "B08GSBHSH3",
+      "B00NW4YJ7Q",
+      "B08Q33T1N8"
+    ]
+  },
+  {
+    "id": "soap-travel-sheets",
+    "query": "I want tiny dry pieces I can wet to wash my hands instead of carrying a bottle of soap.",
+    "difficulty": "hard",
+    "pass_criterion": "Portable paper or dissolvable soap sheets made for handwashing.",
+    "relevant_asin": [
+      "B07PWLXFR5",
+      "B087BJCKS7",
+      "B085TPPJZS",
+      "B087JMH85P",
+      "B08FTLH7QK"
+    ]
+  },
+  {
+    "id": "microfiber-hair-wrap",
+    "query": "I want something to twist up after a shower so the ends of my wet hair are not dripping down my shirt.",
+    "difficulty": "hard",
+    "pass_criterion": "An absorbent hair towel or turban wrap designed to secure wet hair after washing.",
+    "relevant_asin": [
+      "B072Y836S4",
+      "B07PJTVNDN",
+      "B01LFVA6Z6",
+      "B07B7M32DJ",
+      "B07W8HJLP9",
+      "B07KP23TGK",
+      "B078WZGPDB",
+      "B0795GH78J"
+    ]
+  },
+  {
+    "id": "eye-dropper-skincare",
+    "query": "I need a little dark glass bottle that lets me put one drop of my face oil on at a time.",
+    "difficulty": "hard",
+    "pass_criterion": "An amber or other dark glass dropper bottle sold for cosmetic oils or serums.",
+    "relevant_asin": [
+      "B01N6N2MWD",
+      "B07YM3HDRT",
+      "B08CDMLPQQ"
+    ]
+  },
+  {
+    "id": "back-lotion-aid",
+    "query": "I cannot reach the middle of my back to put moisturizer on it. Is there a tool that does that?",
+    "difficulty": "hard",
+    "pass_criterion": "A long-handled applicator or strap designed explicitly to apply lotion to the back.",
+    "relevant_asin": [
+      "B07TXX1YZ8",
+      "B07TZNMXKM",
+      "B08X12JYQM",
+      "B07B37VC3J",
+      "B0756S5Q6Z",
+      "B00GMT1MR8"
+    ]
+  },
+  {
+    "id": "nail-dust-brush",
+    "query": "I want to brush off the powder all over my fingers after filing my nails.",
+    "difficulty": "hard",
+    "pass_criterion": "A manicure dust brush specifically designed to sweep off nail filing dust.",
+    "relevant_asin": [
+      "B087JLXJ8S",
+      "B076YLMVRK",
+      "B01DBRANDW",
+      "B01J0QI6HI",
+      "B00HZZ022O",
+      "B08KY9S3S3",
+      "B07D1JG7RP",
+      "B07D1KD6L8",
+      "B07D1K5YZ2"
+    ]
+  },
+  {
+    "id": "scalp-dye-protector",
+    "query": "What do I put around my hairline so dye does not stain my forehead?",
+    "difficulty": "hard",
+    "pass_criterion": "A barrier cream or stain-prevention product specifically sold for protecting skin during hair coloring.",
+    "relevant_asin": [
+      "B00JBWH7VI"
+    ]
+  }
+]

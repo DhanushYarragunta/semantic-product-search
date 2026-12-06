@@ -13,8 +13,7 @@ queries and I can compare two eval runs against each other.
 
 Note: the eval_queries.json currently committed in the repo is the older set
 from my first run, made before I wrote this script. Running this overwrites it,
-so the numbers in the README are from the old set and are not directly
-comparable to what you get after re-running.
+so the historical metrics in eval/eval_results.json correspond to the old set.
 """
 
 import json

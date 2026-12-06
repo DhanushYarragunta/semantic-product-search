@@ -68,8 +68,9 @@ def load_product_metadata():
     df = df.drop_duplicates(subset="parent_asin", keep="first")
     print(f"After removing duplicate asins: {len(df):,}")
 
-    if len(df) > config.PRODUCT_SAMPLE_SIZE:
-        df = df.sample(n=config.PRODUCT_SAMPLE_SIZE, random_state=config.RANDOM_SEED)
+    sample_size = config.PRODUCT_SAMPLE_SIZE
+    if sample_size is not None and len(df) > sample_size:
+        df = df.sample(n=sample_size, random_state=config.RANDOM_SEED)
         print(f"Sampled down to {len(df):,} products")
 
     output_cols = [
@@ -177,9 +178,9 @@ def print_stats(products_df, reviews_df):
     for col in ["description", "features", "price_clean", "store"]:
         if col not in products_df.columns:
             continue
-        filled = products_df[col].notna()
-        # text columns can be present but blank, so check the length too
-        if products_df[col].dtype == object:
-            filled = filled & (products_df[col].str.strip().str.len() > 0)
+        values = products_df[col]
+        filled = values.notna()
+        if col != "price_clean":
+            filled = filled & values.astype("string").str.strip().ne("")
         print(f"  {col} filled for {filled.sum() / len(products_df) * 100:.1f}% of products")
     print("-" * 55)

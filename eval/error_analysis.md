@@ -2,7 +2,7 @@
 
 My notes on what the evaluation numbers actually mean, what turned out to be a
 bug in my code, and what is a real limitation of the way I set the experiment
-up. The numbers are in `eval_results.json` and in the README, and they are from
+up. The numbers are in `eval_results.json` and they are from
 my first run, before I fixed the two text cleaning bugs described below.
 
 ## Part 1: two bugs in my text cleaning

@@ -1,6 +1,6 @@
 """Step 6: the interactive RAG demo.
 
-Search a product by name, pick one, then keep asking questions about it.
+Describe a product or search by title, pick a result, and ask about its reviews.
 Needs Ollama running with phi3:mini pulled.
 """
 
@@ -9,7 +9,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent.parent))
 from src.data_loader import load_processed_products, load_processed_reviews
-from src.rag_qa import ProductQA
+from src.product_search import ProductSearch
+from src.rag_qa import NO_REVIEWS_MESSAGE, ProductQA
 
 MAX_SHOWN = 10
 
@@ -26,30 +27,30 @@ def main():
         print(e)
         return
 
+    try:
+        run_demo(products_df, reviews_df)
+    except (EOFError, KeyboardInterrupt):
+        pass
+    print("\nBye!")
+
+
+def run_demo(products_df, reviews_df):
     qa = ProductQA(reviews_df)
-
-    # only products that actually have reviews can be answered about
+    catalog = products_df.set_index("parent_asin")
     answerable = set(reviews_df["parent_asin"].unique())
-
-    def find_products(name_query):
-        # regex=False, otherwise a title search like "C+ Shine" or "*cream"
-        # crashes pandas because it treats the input as a regex
-        mask = products_df["title"].str.contains(name_query, case=False, na=False, regex=False)
-        matches = products_df[mask]
-        return matches[matches["parent_asin"].isin(answerable)]
+    reviewed_catalog = catalog[catalog.index.isin(answerable)]
+    product_search = None
 
     while True:
         print("\n" + "-" * 55)
         print("1. Search a product by name")
         print("2. Show some products that have reviews")
         print("3. Quit")
+        print("4. Describe a product in your own words")
 
-        try:
-            choice = input("\nChoose (1-3): ").strip()
-        except (EOFError, KeyboardInterrupt):
-            break
+        choice = input("\nChoose (1-4): ").strip().lower()
 
-        if choice == "3" or choice.lower() in ["q", "quit", "exit"]:
+        if choice in ("3", "q", "quit", "exit"):
             break
 
         if choice == "1":
@@ -57,42 +58,72 @@ def main():
             if not query:
                 print("Please type something.")
                 continue
-            results = find_products(query)
+            # Treat punctuation in a title, such as "C+ Shine", literally.
+            matches = reviewed_catalog["title"].str.contains(
+                query, case=False, na=False, regex=False
+            )
+            results = reviewed_catalog[matches]
             if results.empty:
                 print(f"No product with reviews matches '{query}'.")
                 continue
         elif choice == "2":
-            results = products_df[products_df["parent_asin"].isin(answerable)]
+            results = reviewed_catalog
+        elif choice == "4":
+            query = input("What are you looking for? ").strip()
+            if not query:
+                print("Please type something.")
+                continue
+            try:
+                if product_search is None:
+                    product_search = ProductSearch(products_df)
+                hits = product_search.search(query)
+            except (OSError, ValueError, RuntimeError) as exc:
+                print(f"Semantic search unavailable: {exc}")
+                continue
+            results = catalog.loc[[asin for asin, _ in hits]]
         else:
             print("Invalid choice.")
             continue
 
-        # I print only MAX_SHOWN rows, so the selection must also be limited to
-        # those. Earlier it accepted any number up to len(results) and picked a
-        # product that was never even shown.
+        if results.empty:
+            print("No products found.")
+            continue
+
         shown = results.head(MAX_SHOWN)
         print(f"\nFound {len(results)} products, showing {len(shown)}:")
-        for i, (_, row) in enumerate(shown.iterrows(), 1):
-            print(f"  [{i}] {row['title'][:65]}")
+        for i, (asin, row) in enumerate(shown.iterrows(), 1):
+            review_status = " (no reviews)" if asin not in answerable else ""
+            print(f"  [{i}] {row['title']}{review_status}")
 
-        pick = input(f"\nSelect a product [1-{len(shown)}]: ").strip()
-        if not pick.isdigit() or not (1 <= int(pick) <= len(shown)):
+        pick = input(f"\nSelect a product [1-{len(shown)}] or type 'back': ").strip().lower()
+        if pick in ("back", "b"):
+            continue
+        try:
+            position = int(pick)
+        except ValueError:
+            print("Invalid selection.")
+            continue
+        if not 1 <= position <= len(shown):
             print("Invalid selection.")
             continue
 
-        product = shown.iloc[int(pick) - 1]
+        product = shown.iloc[position - 1]
+        asin = product.name
         print(f"\nSelected: {product['title']}")
-        print(f"ASIN: {product['parent_asin']}")
+        print(f"ASIN: {asin}")
+        if asin not in answerable:
+            print(NO_REVIEWS_MESSAGE)
+            continue
 
         while True:
-            question = input("\nAsk a question ('back' to pick another): ").strip()
+            question = input("\nAsk a question ('back' to return to the menu): ").strip()
             if question.lower() in ["back", "b", "quit", "q"]:
                 break
             if not question:
                 continue
 
             print("Thinking...")
-            result = qa.answer_question(product["parent_asin"], question)
+            result = qa.answer_question(asin, question)
 
             print("\nAnswer:")
             print(result["answer"])
@@ -103,8 +134,6 @@ def main():
                 for i, review in enumerate(result["reviews"], 1):
                     text = str(review.get("review_text", "")).strip()[:140]
                     print(f"  [{i}] (rating {review.get('rating', '?')}) {text}...")
-
-    print("\nBye!")
 
 
 if __name__ == "__main__":
